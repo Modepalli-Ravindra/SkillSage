@@ -1,12 +1,72 @@
-# React + Vite
+# AI Interview Coach 🎯
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered web app built with *React 19 + Vite + TailwindCSS, featuring code editing with **CodeMirror* and UI icons from *Lucide React*.  
+This app helps users practice coding interviews, receive feedback, and improve their problem-solving skills.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+## 🚀 Tech Stack
+- *Frontend:* React 19, Vite
+- *Styling:* TailwindCSS
+- *Code Editor:* @uiw/react-codemirror with Dracula theme
+- *Icons:* Lucide React
+- *Linting:* ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+## 📂 Project Structure
+ai-interview-coach/
+├── public/ # Static assets
+├── src/
+│ ├── assets/ # Images, icons, etc.
+│ ├── components/ # Reusable UI components
+│ ├── pages/ # App pages
+│ ├── App.jsx # Main app component
+│ ├── main.jsx # React entry point
+│ └── index.css # Tailwind base styles
+├── package.json # Project dependencies & scripts
+├── vite.config.js # Vite config
+└── README.md # Project documentation
+
+
+
+## ⚙ Setup & Installation
+
+### 1️⃣ Clone the repository
+
+git clone https://github.com/your-username/ai-interview-coach.git
+cd ai-interview-coach
+2️⃣ Install dependencies
+
+npm install
+3️⃣ Start the development server
+
+npm run dev
+Now open http://localhost:5173 🎉
+
+🛠 Available Scripts
+npm run dev → Start local dev server
+
+npm run build → Build for production
+
+npm run preview → Preview production build
+
+npm run lint → Run ESLint checks
+
+🌟 Features
+🖥 Real-time code editor (CodeMirror with syntax highlighting)
+
+🎨 Beautiful UI with TailwindCSS
+
+🔍 Lucide React icons for clean visuals
+
+⚡ Fast bundling with Vite
+
+🤝 Contributing
+Pull requests are welcome!
+For major changes, please open an issue first to discuss what you’d like to change.
+
+📜 License
+This project is licensed under the MIT License.
+
+
